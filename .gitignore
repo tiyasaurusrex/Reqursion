@@ -1,0 +1,16 @@
+.env
+backend/.env
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+frontend/node_modules/
+frontend/.next/
+node_modules/
+.next/
+*.egg-info/
+dist/
+.env.local
+agent-config.json
