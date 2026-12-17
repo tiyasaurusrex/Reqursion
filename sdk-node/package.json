@@ -1,0 +1,14 @@
+{
+  "name": "reqursion",
+  "version": "0.1.0",
+  "description": "Reqursion Express recording middleware",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": "./src/index.js",
+  "engines": {
+    "node": ">=18"
+  },
+  "peerDependencies": {
+    "express": ">=4"
+  }
+}

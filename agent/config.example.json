@@ -1,0 +1,16 @@
+{
+  "targets": {
+    "ENVIRONMENT_UUID": {
+      "base_url": "http://127.0.0.1:9000",
+      "allowed_methods": [
+        "GET",
+        "HEAD",
+        "OPTIONS"
+      ],
+      "excluded_paths": [
+        "/admin"
+      ],
+      "header_overrides": {}
+    }
+  }
+}
